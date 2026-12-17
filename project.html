@@ -462,10 +462,10 @@
             <input id="mrjTabPc" name="mrjChanTab" type="radio" />
 
             <div aria-label="اختر قناة" class="mrj-chan-tabs" role="tablist">
-              <label for="mrjTabYt"><span class="mrj-tab-ic">▶</span>يوتيوب</label>
-              <label for="mrjTabLi"><span class="mrj-tab-ic">in</span>لينكدإن</label>
-              <label for="mrjTabX"><span class="mrj-tab-ic">𝕏</span>إكس (X)</label>
-              <label for="mrjTabPc"><span class="mrj-tab-ic">◉</span>بودكاست</label>
+              <label for="mrjTabYt"><span class="mrj-tab-ic mrj-tab-ic--yt"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" width="11" height="11"><path fill="#fff" d="M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z"/></svg></span>يوتيوب</label>
+              <label for="mrjTabLi"><span class="mrj-tab-ic mrj-tab-ic--li"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="10" height="10"><path fill="#fff" d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></svg></span>لينكدإن</label>
+              <label for="mrjTabX"><span class="mrj-tab-ic mrj-tab-ic--x"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="10" height="10"><path fill="#fff" d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"/></svg></span>إكس (X)</label>
+              <label for="mrjTabPc"><span class="mrj-tab-ic mrj-tab-ic--pc"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="11" height="11"><path fill="#fff" d="M336 359.8c39.1-32.3 64-81.1 64-135.8 0-97.2-78.8-176-176-176S48 126.8 48 224C48 278.7 72.9 327.5 112 359.8 112.4 377.4 115.2 400.2 118.4 421.6 48 383.9 0 309.5 0 224 0 100.3 100.3 0 224 0S448 100.3 448 224c0 85.6-48 159.9-118.5 197.6 3.3-21.4 6-44.2 6.4-61.8zm-14-53.4c-8.3-12.6-19.2-21.6-30.4-27.8-2.1-1.1-4.2-2.2-6.3-3.2 11.7-13.9 18.8-31.9 18.8-51.5 0-44.2-35.8-80-80-80s-80 35.8-80 80c0 19.6 7.1 37.6 18.8 51.5-2.1 1-4.2 2-6.3 3.2-11.2 6.2-22.1 15.2-30.4 27.8-18.8-22.3-30.1-51-30.1-82.4 0-70.7 57.3-128 128-128s128 57.3 128 128c0 31.4-11.3 60.2-30.1 82.4zM224 312c32.9 0 64 8.6 64 43.8 0 33-12.9 104.1-20.6 132.9-5.1 19-24.5 23.4-43.4 23.4s-38.2-4.4-43.4-23.4c-7.8-28.5-20.6-99.7-20.6-132.8 0-35.1 31.1-43.8 64-43.8zm0-128a40 40 0 1 1 0 80 40 40 0 1 1 0-80z"/></svg></span>بودكاست</label>
             </div>
 
             <div class="mrj-chan-panels">
@@ -486,36 +486,66 @@
                     <b>مَرْجِع بـ15 ثانية — شغّل الفيديو وجرّبه</b>
                     <span>فيديو تعريفي حقيقي · ليس تصميمًا ثابتًا</span>
                   </div>
-                  <a class="mrj-yt-card" href="#p-channels">
-                    <div class="mrj-yt-thumb mrj-yt-thumb--long"><span class="mrj-yt-dur">8:12</span></div>
+                  <div class="mrj-yt-card mrj-yt-card--live">
+                    <div class="mrj-yt-thumb mrj-yt-thumb--long mrj-yt-thumb--video">
+                      <video class="mrj-yt-video" controls preload="metadata" playsinline>
+                        <source src="assets/video/clip1-cinema-license.mp4" type="video/mp4">
+                      </video>
+                      <span class="mrj-yt-dur">8:12 · نموذج فعلي</span>
+                    </div>
                     <b>ليش السينما محتاجة ترخيص؟ (وإنت مش فاهم ليه)</b>
                     <span>12 ألف مشاهدة · فيديو شرح</span>
-                  </a>
-                  <a class="mrj-yt-card" href="#p-channels">
-                    <div class="mrj-yt-thumb mrj-yt-thumb--short"><span class="mrj-yt-dur">0:45</span></div>
+                  </div>
+                  <div class="mrj-yt-card mrj-yt-card--live">
+                    <div class="mrj-yt-thumb mrj-yt-thumb--short mrj-yt-thumb--video">
+                      <video class="mrj-yt-video" controls preload="metadata" playsinline>
+                        <source src="assets/video/clip2-three-questions.mp4" type="video/mp4">
+                      </video>
+                      <span class="mrj-yt-dur">0:45 · نموذج فعلي</span>
+                    </div>
                     <b>3 أسئلة قبل ما تنشر صورة #Shorts</b>
                     <span>28 ألف مشاهدة · Shorts</span>
-                  </a>
-                  <a class="mrj-yt-card" href="#p-channels">
-                    <div class="mrj-yt-thumb mrj-yt-thumb--long"><span class="mrj-yt-dur">6:30</span></div>
+                  </div>
+                  <div class="mrj-yt-card mrj-yt-card--live">
+                    <div class="mrj-yt-thumb mrj-yt-thumb--long mrj-yt-thumb--video">
+                      <video class="mrj-yt-video" controls preload="metadata" playsinline>
+                        <source src="assets/video/clip3-five-things.mp4" type="video/mp4">
+                      </video>
+                      <span class="mrj-yt-dur">6:30 · نموذج فعلي</span>
+                    </div>
                     <b>داخل اللائحة: 5 أشياء ما كنت تعرفها عن نظام الإعلام المرئي</b>
                     <span>9 آلاف مشاهدة · فيديو شرح</span>
-                  </a>
-                  <a class="mrj-yt-card" href="#p-channels">
-                    <div class="mrj-yt-thumb mrj-yt-thumb--short"><span class="mrj-yt-dur">0:38</span></div>
+                  </div>
+                  <div class="mrj-yt-card mrj-yt-card--live">
+                    <div class="mrj-yt-thumb mrj-yt-thumb--short mrj-yt-thumb--video">
+                      <video class="mrj-yt-video" controls preload="metadata" playsinline>
+                        <source src="assets/video/clip4-ad-disclosure.mp4" type="video/mp4">
+                      </video>
+                      <span class="mrj-yt-dur">0:38 · نموذج فعلي</span>
+                    </div>
                     <b>غرامة إعلان بدون إفصاح؟ إليك الحل #Shorts</b>
                     <span>19 ألف مشاهدة · Shorts</span>
-                  </a>
-                  <a class="mrj-yt-card" href="#p-channels">
-                    <div class="mrj-yt-thumb mrj-yt-thumb--long"><span class="mrj-yt-dur">5:15</span></div>
+                  </div>
+                  <div class="mrj-yt-card mrj-yt-card--live">
+                    <div class="mrj-yt-thumb mrj-yt-thumb--long mrj-yt-thumb--video">
+                      <video class="mrj-yt-video" controls preload="metadata" playsinline>
+                        <source src="assets/video/clip5-one-photo-fine.mp4" type="video/mp4">
+                      </video>
+                      <span class="mrj-yt-dur">5:15 · نموذج فعلي</span>
+                    </div>
                     <b>قصة حقيقية: مؤسسة اتغرّمت بسبب صورة واحدة</b>
                     <span>15 ألف مشاهدة · دراسة حالة</span>
-                  </a>
-                  <a class="mrj-yt-card" href="#p-channels">
-                    <div class="mrj-yt-thumb mrj-yt-thumb--short"><span class="mrj-yt-dur">0:50</span></div>
+                  </div>
+                  <div class="mrj-yt-card mrj-yt-card--live">
+                    <div class="mrj-yt-thumb mrj-yt-thumb--short mrj-yt-thumb--video">
+                      <video class="mrj-yt-video" controls preload="metadata" playsinline>
+                        <source src="assets/video/clip6-who-can-license.mp4" type="video/mp4">
+                      </video>
+                      <span class="mrj-yt-dur">0:50 · نموذج فعلي</span>
+                    </div>
                     <b>مين يقدر ياخذ ترخيص نشاط مرئي؟ #Shorts</b>
                     <span>11 ألف مشاهدة · Shorts</span>
-                  </a>
+                  </div>
                 </div>
               </div>
 
@@ -613,7 +643,11 @@
         .mrj-chan > input{position:absolute;opacity:0;pointer-events:none}
         .mrj-chan-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
         .mrj-chan-tabs label{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;border:1px solid var(--line);font-weight:700;font-size:14px;cursor:pointer;color:var(--muted);background:#fff;transition:.15s}
-        .mrj-tab-ic{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--bg);font-size:11px;font-weight:800}
+        .mrj-tab-ic{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--muted);font-size:11px;font-weight:800;flex:0 0 auto}
+        .mrj-tab-ic--yt{background:#e14b4b}
+        .mrj-tab-ic--li{background:#1f8fd6}
+        .mrj-tab-ic--x{background:#20242b}
+        .mrj-tab-ic--pc{background:var(--turq)}
         .mrj-panel{display:none}
         #mrjTabYt:checked ~ .mrj-chan-tabs label[for="mrjTabYt"],
         #mrjTabLi:checked ~ .mrj-chan-tabs label[for="mrjTabLi"],
@@ -709,5 +743,3 @@
     <script src="js/project.js?v=4"></script>
   </body>
 </html>
-
-successfully downloaded text file (SHA: 3d625da965ffa81eada3d87f6a81d3b1aa0c96c0)
