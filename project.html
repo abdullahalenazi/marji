@@ -476,6 +476,16 @@
                   <div><b>مَرْجِع</b><span>قناة تعليمية · إعلام مسؤول</span></div>
                 </div>
                 <div class="mrj-yt-grid">
+                  <div class="mrj-yt-card mrj-yt-card--live">
+                    <div class="mrj-yt-thumb mrj-yt-thumb--long mrj-yt-thumb--video">
+                      <video class="mrj-yt-video" controls preload="metadata" playsinline>
+                        <source src="assets/video/marji-intro.mp4" type="video/mp4">
+                      </video>
+                      <span class="mrj-yt-dur">0:15 · نموذج فعلي</span>
+                    </div>
+                    <b>مَرْجِع بـ15 ثانية — شغّل الفيديو وجرّبه</b>
+                    <span>فيديو تعريفي حقيقي · ليس تصميمًا ثابتًا</span>
+                  </div>
                   <a class="mrj-yt-card" href="#p-channels">
                     <div class="mrj-yt-thumb mrj-yt-thumb--long"><span class="mrj-yt-dur">8:12</span></div>
                     <b>ليش السينما محتاجة ترخيص؟ (وإنت مش فاهم ليه)</b>
@@ -624,7 +634,12 @@
         .mrj-yt-thumb--long{aspect-ratio:16/9}
         .mrj-yt-thumb--short{aspect-ratio:9/14;max-width:140px}
         .mrj-yt-thumb::before{content:"▶";color:#fff;font-size:22px;opacity:.85}
-        .mrj-yt-dur{position:absolute;bottom:6px;left:6px;background:rgba(0,0,0,.75);color:#fff;font-size:11px;padding:1px 6px;border-radius:4px;font-weight:700}
+        .mrj-yt-dur{position:absolute;bottom:6px;left:6px;background:rgba(0,0,0,.75);color:#fff;font-size:11px;padding:1px 6px;border-radius:4px;font-weight:700;z-index:2}
+        .mrj-yt-thumb--video::before{content:none}
+        .mrj-yt-thumb--video{overflow:hidden;background:#000}
+        .mrj-yt-video{width:100%;height:100%;object-fit:cover;border-radius:12px}
+        .mrj-yt-card--live{cursor:default}
+        .mrj-yt-card--live b{color:var(--turq)}
         .mrj-yt-card b{display:block;font-size:14px;line-height:1.5;margin-bottom:4px}
         .mrj-yt-card span{color:var(--muted);font-size:12px}
 
