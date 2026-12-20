@@ -428,3 +428,25 @@
   addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 })();
+
+/* قسم «النموذج الأولي»: يظهر الفيديو/الصوت فقط إذا كان الملف مرفوعًا فعليًا، وإلا يبقى الوصف النصي */
+(() => {
+  "use strict";
+  document.querySelectorAll("video[data-src], audio[data-src]").forEach((m) => {
+    const list = m.dataset.src.split("|");
+    const tryNext = (i) => {
+      if (i >= list.length) return;
+      fetch(list[i], { method: "HEAD" }).then(
+        (r) => {
+          if (!r.ok) return tryNext(i + 1);
+          m.src = list[i];
+          m.hidden = false;
+          const fb = m.parentElement.querySelector(".pj-video-fallback");
+          if (fb) fb.hidden = true;
+        },
+        () => tryNext(i + 1),
+      );
+    };
+    tryNext(0);
+  });
+})();
