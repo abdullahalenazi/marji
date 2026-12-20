@@ -203,7 +203,7 @@
     $("#memberRole").textContent = m.role;
     $("#memberBio").textContent = m.bio;
     const badge = $("#memberBadge");
-    badge.innerHTML = m.verified ? '<span class="status yes">' + BADGE + " مسجّل مهنيًا لدى الهيئة العامة لتنظيم الإعلام</span><small class=\"gm-note\">يتحقق مَرْجِع من رقم التسجيل قبل منح العلامة.</small>" : "";
+    badge.innerHTML = m.verified ? '<span class="status yes">' + BADGE + " مسجّل مهنيًا لدى الهيئة العامة لتنظيم الإعلام</span><small class=\"gm-note\">عضو تجريبي توضيحي؛ توثيق الأعضاء لدى الهيئة ميزة مستقبلية مقترحة وليست مفعّلة حاليًا.</small>" : "";
     $(".member-dialog .sample-ribbon").hidden = !m.sample;
     $(".profile-sub").textContent = (m.pronoun === "f" ? "مقالاتها" : "مقالاته") + " في مَرْجِع";
     $("#memberTags").replaceChildren(...m.tags.map((t) => el("span", null, t)));
