@@ -132,6 +132,11 @@ summary:focus-visible {
     font-size: 12px;
   }
 }
+@media (max-width: 340px) {
+  .header .brand img {
+    width: 98px;
+  }
+}
 
 /* الأزرار */
 .btn,
@@ -1504,7 +1509,12 @@ body {
   }
 }
 @media (max-width: 400px) {
+  .navcta-wrap {
+    gap: 6px;
+  }
   .proto-badge {
-    display: none;
+    font-size: 9px;
+    padding: 3px 7px;
+    letter-spacing: 0;
   }
 }
