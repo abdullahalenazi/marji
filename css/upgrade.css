@@ -1907,11 +1907,11 @@ body {
 .mrj-yt-avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;background:var(--navy)}
 .mrj-yt-head div b{display:block;font-size:15px}
 .mrj-yt-head div span{color:var(--muted);font-size:13px}
-.mrj-yt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.mrj-yt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,240px));justify-content:center;gap:18px}
 .mrj-yt-card{display:block;text-decoration:none;color:var(--ink)}
 .mrj-yt-thumb{position:relative;border-radius:12px;background:linear-gradient(135deg,var(--navy),var(--navy2));margin-bottom:8px;display:flex;align-items:center;justify-content:center}
 .mrj-yt-thumb--long{aspect-ratio:16/9}
-.mrj-yt-thumb--short{aspect-ratio:9/14;max-width:140px}
+.mrj-yt-thumb--short{aspect-ratio:9/14}
 .mrj-yt-thumb::before{content:"▶";color:#fff;font-size:22px;opacity:.85}
 .mrj-yt-dur{position:absolute;bottom:6px;left:6px;background:rgba(0,0,0,.75);color:#fff;font-size:11px;padding:1px 6px;border-radius:4px;font-weight:700;z-index:2}
 .mrj-yt-thumb--video::before{content:none}
